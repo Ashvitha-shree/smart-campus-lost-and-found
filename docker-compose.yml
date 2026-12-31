@@ -14,6 +14,7 @@ services:
       interval: 5s
       retries: 30
   app:
+    image: ashvithashree/smart-campus-lost-and-found:latest
     build: .
     ports: ["127.0.0.1:8501:8501"]
     environment:
