@@ -2,7 +2,7 @@ import streamlit as st
 from services import user_service
 from ui import attempt
 
-st.title("Student Registration")
+st.title("Student Registration ")
 with st.form("register"):
     name = st.text_input("Full name")
     email = st.text_input("College email")
